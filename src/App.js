@@ -322,8 +322,10 @@ function App() {
               <p className="lead-copy">
                 I’m a software developer with over a decade of experience across object-oriented systems,
                 full-stack products, and applied AI. At IBM, I engineer frameworks that power IMS backend services
-                and develop an AI-powered mainframe agent. Outside work, I build Tallyrus for bulk document
-                intelligence and Dahli for secure, multi-server MCP workflows.
+                and develop an AI-powered mainframe agent. Outside work, I founded Tallyrus, an AI grading startup
+                that evaluates large document sets against consistent, customizable rubrics. I also build projects
+                focused on mainframe automation and more efficient, secure AI and MCP infrastructure, including
+                Dahli’s multi-server workflows.
               </p>
               <div className="quick-skills" aria-label="Key skills">
                 {['Backend systems', 'AI product development', 'MCP architecture', 'Full-stack engineering', 'Developer tooling'].map((skill) => (
