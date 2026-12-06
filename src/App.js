@@ -33,13 +33,16 @@ const experience = [
     link: 'https://www.linkedin.com/in/gautham-pandian/',
   },
   {
-    title: 'Software Engineer',
+    title: 'Founder and Lead Developer',
     organization: 'Glidestone',
     date: 'Present',
     logo: glidestoneLogo,
     markClass: 'mark-glidestone',
-    description:
-      'Build and modernize applications, legacy systems, and software infrastructure that businesses and institutions rely on to run their operations.',
+    highlights: [
+      'Build and redesign applications and websites for businesses and institutions.',
+      'Modernize legacy software so teams can maintain it and build on it.',
+      'Build infrastructure that deploys, connects, and runs business software.',
+    ],
     link: 'https://www.glidestone.co/',
   },
   {
@@ -221,7 +224,7 @@ function Timeline({ items }) {
               </div>
               <span className="timeline-date">{item.date}</span>
             </div>
-            <p>{item.description}</p>
+            {item.description && <p>{item.description}</p>}
             {item.highlights && (
               <ul>
                 {item.highlights.map((highlight) => <li key={highlight}>{highlight}</li>)}
