@@ -334,10 +334,7 @@ function App() {
                 I’m a software developer with over a decade of experience across object-oriented systems,
                 full-stack products, and applied AI. At IBM, I engineer frameworks that power IMS backend services
                 and develop an AI-powered mainframe agent. I also build internal applications and modernize the
-                legacy systems and infrastructure that organizations rely on day to day. As the founding engineer
-                at Tallyrus, I built an AI tool that evaluates large document sets against consistent, customizable
-                rubrics. My other projects focus on mainframe automation and secure AI and MCP infrastructure,
-                including Dahli’s multi-server workflows.
+                legacy systems and infrastructure that organizations rely on day to day.
               </p>
               <div className="quick-skills" aria-label="Key skills">
                 {['Backend systems', 'AI product development', 'MCP architecture', 'Full-stack engineering', 'Developer tooling'].map((skill) => (
