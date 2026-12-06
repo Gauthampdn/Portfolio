@@ -392,6 +392,8 @@ main {
 
 .mark-ibm { background: #0f62fe; }
 .mark-ibm img { width: 74%; filter: brightness(0) invert(1); }
+.mark-glidestone { background: #08090a; }
+.mark-glidestone img { filter: brightness(0) invert(1); }
 .mark-tallyrus { background: #e9d7b8; }
 .mark-aggieworks { background: #23152f; }
 .mark-dahli { background: #f3e8dc; }

@@ -6,6 +6,7 @@ import 'lenis/dist/lenis.css';
 
 import profilePhoto from './backgrounds/arms.jpg';
 import ibmLogo from './backgrounds/ibm.png';
+import glidestoneLogo from './backgrounds/glidestone.svg';
 import tallyrusLogo from './backgrounds/goat_tr.png';
 import aggieworksLogo from './backgrounds/aggieworks.png';
 import dahliLogo from './backgrounds/dahli.png';
@@ -32,7 +33,17 @@ const experience = [
     link: 'https://www.linkedin.com/in/gautham-pandian/',
   },
   {
-    title: 'Founder & Engineer',
+    title: 'Software Engineer',
+    organization: 'Glidestone',
+    date: 'Present',
+    logo: glidestoneLogo,
+    markClass: 'mark-glidestone',
+    description:
+      'Build and modernize applications, legacy systems, and software infrastructure that businesses and institutions rely on to run their operations.',
+    link: 'https://www.glidestone.co/',
+  },
+  {
+    title: 'Founding Engineer',
     organization: 'Tallyrus',
     date: 'January 2022 — Present',
     logo: tallyrusLogo,
@@ -236,7 +247,7 @@ function ProfilePanel({ mobile = false, closeMenu }) {
         <div>
           <p className="eyebrow">Software Engineer</p>
           <h1>Gautham Pandian</h1>
-          <p className="profile-line">Building reliable backend systems, AI products, and secure MCP infrastructure.</p>
+          <p className="profile-line">Building and modernizing business software, from backend systems to AI products and secure MCP infrastructure.</p>
         </div>
 
         <div className="profile-facts">
@@ -322,10 +333,11 @@ function App() {
               <p className="lead-copy">
                 I’m a software developer with over a decade of experience across object-oriented systems,
                 full-stack products, and applied AI. At IBM, I engineer frameworks that power IMS backend services
-                and develop an AI-powered mainframe agent. Outside work, I founded Tallyrus, an AI grading startup
-                that evaluates large document sets against consistent, customizable rubrics. I also build projects
-                focused on mainframe automation and more efficient, secure AI and MCP infrastructure, including
-                Dahli’s multi-server workflows.
+                and develop an AI-powered mainframe agent. I also build internal applications and modernize the
+                legacy systems and infrastructure that organizations rely on day to day. As the founding engineer
+                at Tallyrus, I built an AI tool that evaluates large document sets against consistent, customizable
+                rubrics. My other projects focus on mainframe automation and secure AI and MCP infrastructure,
+                including Dahli’s multi-server workflows.
               </p>
               <div className="quick-skills" aria-label="Key skills">
                 {['Backend systems', 'AI product development', 'MCP architecture', 'Full-stack engineering', 'Developer tooling'].map((skill) => (
